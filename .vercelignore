@@ -1,0 +1,12 @@
+node_modules
+.git
+.gitignore
+README.md
+SETUP.md
+VERIFY.md
+PROJECT_SUMMARY.md
+QUICK_REFERENCE.md
+*.pdf
+.env
+.env.local
+uploads
